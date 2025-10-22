@@ -8,7 +8,7 @@ public class Repositorio<T> implements IRepositorio{
     private PersistenceManagerFactory pmf;
 
     public Repositorio(String persistenceUnit){
-    pmf = JDOHelper.getPersistenceManagerFactory("persistenceUnit");
+    pmf = JDOHelper.getPersistenceManagerFactory(persistenceUnit);
     }
 
     @Override
